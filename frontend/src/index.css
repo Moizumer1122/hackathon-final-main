@@ -1,0 +1,26 @@
+/* Global reset to remove any white borders */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+
+  --primary-color: #6366f1; /* Indigo-500 */
+  --secondary-color: #a78bfa; /* Purple-300 */
+
+}
